@@ -120,8 +120,6 @@ Each category is called a seed. Use one or more. Each seed switches on the modul
 | Numbers your username or name may end in (optional) | A birth year or lucky number. Auto-pivot also searches your username and your first and last name plus each number (jroe becomes jroe1990, Jane Roe becomes janeroe1990), as a handle and at Gmail. It does nothing without a username or a two-part name, and with auto-pivot off the results wait in **Pivots**. |
 | File (image, PDF, DOCX, video, up to 25 MB) | Reads hidden data such as camera, time, GPS and document author. |
 
-**Case label** names the case. **Hide Fields** collapses the individual fields.
-
 ### Depth
 
 | Depth | Username sites checked | Use it when |
@@ -331,6 +329,7 @@ Suggested next searches, ranked by how much they are likely to add. Filter by **
 ## Cases and exports
 
 **Cases** (or **Sessions**) lists saved searches. Filter them, reopen one, give it a label and notes, delete one, or **Wipe All**. Deleting also clears the search cache.
+**Case label** names the case. **Hide Fields** collapses the individual fields.
 
 ![Cases](docs/img/cases.png)
 
