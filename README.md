@@ -10,7 +10,7 @@ Check what is publicly findable about yourself, see how sure the app is about ea
 
 ![Report overview](docs/img/dossier-overview.png)
 
-*Every screenshot on this page comes from an invented person, "Jordan Mercer", to protect privacy.*
+*Every screenshot on this page comes from an invented person, "Jordan Mercer" for demonstration purposes.*
 
 ## Contents
 
