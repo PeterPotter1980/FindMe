@@ -128,8 +128,6 @@ Each category is called a seed. Use one or more. Each seed switches on the modul
 | Standard | about 1,500 | Everyday use. |
 | Deep | about 4,200 | You want the widest sweep and can wait. |
 
-Deeper also searches more sources.
-
 ### Auto-pivot
 
 A pivot uses something the scan found (a handle, email, phone or domain) as the next thing to search. With a username, the name plus each of your numbers is searched as a handle and at Gmail. Two other suggestions are never run on their own: that name at Gmail, and longer handles or addresses seen in the results. An email address guessed from your name is never searched on its own, because it may be a stranger's: run it from the Pivots list if it is yours.
