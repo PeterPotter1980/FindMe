@@ -2,7 +2,7 @@
 
 > **Provided as is, with no support.**
 
-Check what is publicly findable about youself, see how sure the app is about each result, and ask sites to take your information down. Runs on Windows and Android.
+Check what is publicly findable about yourself, see how sure the app is about each result, and ask sites to take your information down. Runs on Windows and Android.
 
 **[Download the latest release](https://github.com/PeterPotter1980/FindMe/releases)**
 
