@@ -406,7 +406,7 @@ The Android app has the same engine and screens as the Windows one, with these d
 - Exports use the Android share sheet.
 - **Update now** downloads and installs a newer APK after you confirm it in the system installer.
 
-<img src="docs/img/android-modules.png" alt="Module list on Android" width="300" /> <img src="docs/img/android-notification.png" alt="Scan complete notification on Android" width="300" />
+<img src="docs/img/android-dossier.png" alt="Exposure risk score on Android" width="260" /> <img src="docs/img/android-accounts.png" alt="Found accounts on Android" width="260" /> <img src="docs/img/android-removals.png" alt="Removal Center on Android" width="260" />
 
 ## Privacy and storage
 
