@@ -98,7 +98,7 @@ A notice appears first, covering lawful use, what leaves your device and what st
 
 ![Legal notice](docs/img/notice-legal.png)
 
-The bar at the top has **Live Telemetry**, module count, **Sessions** (saved cases), **Light / Dark**, **?** (keyboard shortcuts) and **AI Engine** (settings and keys). The left menu switches between **Scan, Dossier, Photos, Removals, Pivots, Guide** and **Cases**.
+The bar at the top has **Live Telemetry**, module count, **Sessions** (saved cases), **Light / Dark**, **?** (keyboard shortcuts) and **AI Engine** (settings and keys). FindMe has a dark and a light theme, switched with **Light / Dark**. The left menu switches between **Scan, Dossier, Photos, Removals, Pivots, Guide** and **Cases**.
 
 ![Empty start screen](docs/img/home-empty.png)
 
@@ -272,17 +272,14 @@ Pictures found on matching profiles, strongest first. Each has links to reverse-
 
 ## Removing your information
 
-FindMe has a dark and a light theme; the Light/Dark button at the top right switches between them.
-
 ![Removal Center](docs/img/removals.png)
 
-The Removal Center walks you through five steps:
+The Removal Center walks you through four steps:
 
 1. **Pick.** Sites and accounts where this person turned up, with several listings from one site shown as one row. Each says plainly whether it is an email request or something you do yourself on a web form.
-2. **About you.** Your name, the email you want replies at, and where you live. Letters name a privacy law only if one covers you. A state with no general consumer privacy law, such as Ohio, gets a plain request under each company's own opt-out policy. Canada, the EU and the UK are listed too. Set up sending from the app here, once.
-3. **Review.** Each email appears the way it will arrive, one at a time, with your details highlighted. Press **Looks good** on each one. You can **edit** a letter, and **Reset to original** brings the first version back. A line tells you why a law is cited, and a warning appears if your text names a law that does not cover you.
-4. **Send.** One summary ("6 emails will go out, 2 need you to use a web form"), one box to tick saying you are this person or their authorised agent, one Send button. Sites that share one mailbox get a single email.
-5. **Do it yourself.** Web-form and account items get a card with **Open link**, **Copy my details** and **Mark done**.
+2. **About you.** Your name, the email you want replies at, and where you live. Letters name a privacy law only if one covers you. A state with no general consumer privacy law, such as Ohio, gets a plain request under each company's own opt-out policy. Canada, the EU and the UK are listed too. Tick the box saying you are this person or their authorised agent; no letter is written until you do. Set up sending from the app here, once.
+3. **Review.** Each email appears the way it will arrive, one at a time, with your details highlighted. Press **Looks good** on each one. You can **edit** a letter, and **Reset to original** brings the first version back. A line tells you why a law is cited, and a letter that names a law which does not cover you cannot be sent.
+4. **Send.** One summary ("6 emails will go out, 2 need you to use a web form") and one Send button. Sites that share one mailbox get a single email. Web-form and account items get a card with **Open link**, **Copy my details** and **Mark done**.
 
 ![Letter preview](docs/img/removal-preview.png)
 
