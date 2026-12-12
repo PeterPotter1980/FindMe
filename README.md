@@ -1,6 +1,8 @@
 # FindMe
 
 > **Provided as is, with no support.**
+>
+> **Note for v3.3.0 Windows users:** If the in-app **Update now** button stalls while swapping `FindMe.exe`, download `FindMe.exe` directly from the [v3.4.0 release page](https://github.com/PeterPotter1980/FindMe/releases/tag/v3.4.0) and replace your existing executable. This updater issue is fixed in v3.4.0 for future updates.
 
 Check what is publicly findable about yourself, see how sure the app is about each result, and ask sites to take your information down. Runs on Windows and Android.
 
