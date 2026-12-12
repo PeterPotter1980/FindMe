@@ -98,7 +98,7 @@ A notice appears first, covering lawful use, what leaves your device and what st
 
 ![Legal notice](docs/img/notice-legal.png)
 
-The bar at the top has **Live Telemetry**, module count, **Sessions** (saved cases), **Light / Dark**, **?** (keyboard shortcuts) and **AI Engine** (settings and keys). FindMe has a dark and a light theme, switched with **Light / Dark**. The left menu switches between **Scan, Dossier, Photos, Removals, Pivots, Guide** and **Cases**.
+The bar at the top switches between **Scan, Dossier, Photos, Removals, Pivots, Cases** and **Guide**, alongside **Live Telemetry**, module count, **Sessions** (saved cases), the **Color Theme** selector (**Carbon Amber**, **Tactical Blueprint**, **Oxide Jade**, **Foundry Daylight**, **Vellum Spec**), **Updates**, **?** (keyboard shortcuts) and **AI Engine** (settings and keys). On narrow screens and Android, the navigation moves to a bottom bar.
 
 ![Empty start screen](docs/img/home-empty.png)
 
