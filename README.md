@@ -107,18 +107,18 @@ The bar at the top switches between **Scan, Dossier, Photos, Removals, Pivots, C
 
 ## Workstation UI and Color Themes
 
-Version 3.4.0 introduces the **Analyst Workstation** interface: a high-density, flush-grid workspace with crisp 1px structural borders, tabular monospace counters, and zero-clutter navigation across desktop and Android.
+Version 3.4.0 has been modified to have an **Analyst Workstation** interface: grid workspace with with borders, tabular mcounters, and a less cluttered navigation across desktop and Android.
 
-- **Desktop command bar and mobile bottom bar:** Switches between **Scan, Dossier, Photos, Removals, Pivots, Cases** and **Guide**, with **Live Telemetry**, active module count, **Sessions**, the **Theme** selector, **Updates**, **?** (keyboard shortcuts) and **AI Engine** always within reach.
-- **Persistent theme selection:** Your chosen theme is saved in browser `localStorage` (`osint_theme`) and updates UI surfaces, status-bar metadata (`#meta-theme-color` on Android), charts, and the Entity Graph automatically.
+- **Desktop command bar and mobile bottom bar:** Switches between **Scan, Dossier, Photos, Removals, Pivots, Cases** and **Guide**, with **Live Telemetry**, active module count, **Sessions**, the **Theme** selector, **Updates**, **?** (keyboard shortcuts) and **AI Engine**.
+- **Persistent theme selection:** Your theme is saved in browser `localStorage` (`osint_theme`) and updates UI surfaces, status-bar metadata (`#meta-theme-color` on Android), charts, and the Entity Graph automatically.
 
 | Theme | Surface Palette | Accent | Best For |
 | --- | --- | --- | --- |
 | **Carbon Amber** (default) | Warm carbon (`#141413` / `#20201E`) | Industrial amber (`#F0943A`) | Low-glare extended analysis |
 | **Tactical Blueprint** | Deep gunmetal (`#0D1014` / `#161B22`) | Steel blue (`#58A6FF`) | High-contrast technical dark mode |
-| **Oxide Jade** | Obsidian (`#101214` / `#191C20`) | Precision jade (`#2BD49B`) | Crisp night telemetry |
+| **Oxide Jade** | Obsidian (`#101214` / `#191C20`) | Precision jade (`#2BD49B`) | Night telemetry |
 | **Foundry Daylight** | Dark command bar (`#16181D`) over light grid (`#EAEEF4` / `#FFFFFF`) | Cobalt blue (`#0F56D9`) | Bright offices and daytime use |
-| **Vellum Spec** | Dark command bar over warm technical paper (`#F2EFE9` / `#FAF8F4`) | Vermilion (`#AE2912`) | Print-like drafting contrast |
+| **Vellum Spec** | Dark command bar over technical paper (`#F2EFE9` / `#FAF8F4`) | Vermilion (`#AE2912`) | Print-like drafting contrast |
 
 ## Scanning and Seeds
 
