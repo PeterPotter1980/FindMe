@@ -2,7 +2,14 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.5.0
+## What's new in 3.6.0
+
+- **Better removal requests:** add up to 3 other emails, phones and addresses so brokers can match your records.
+- **Remove any page you find:** paste its link into the Removal Center.
+- **Brokers relist:** confirmed removals come due again after 60 or 90 days. You review and send.
+- **Progress report:** download what was sent and where it stands.
+
+## Earlier: 3.5.0
 
 - **Finished scans always build their dossier**, even if the app misses the completion signal. Saved results can be rebuilt without scanning again.
 - **Smarter auto-pivot:** searching your first+last username with your name also checks the initial+last form (jordanmercer also checks jmercer), with fewer junk and wrong-person leads.
