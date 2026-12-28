@@ -2,7 +2,11 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.6.0
+## What's new in 3.7.0
+
+- **Weekly check** (Windows, off by default): searches people-search sites again, checks for broker replies and tells you what is due, even when FindMe is closed. It never sends anything.
+
+## Earlier: 3.6.0
 
 - **Better removal requests:** add up to 3 other emails, phones and addresses so brokers can match your records.
 - **Remove any page you find:** paste its link into the Removal Center.
