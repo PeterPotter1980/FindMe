@@ -4,6 +4,15 @@
 >
 > **Note for v3.3.0 Windows users:** If the in-app **Update now** button stalls while swapping `FindMe.exe`, download `FindMe.exe` directly from the [v3.4.0 release page](https://github.com/PeterPotter1980/FindMe/releases/tag/v3.4.0) and replace your existing executable. This updater issue is fixed in v3.4.0 for future updates.
 
+## What's new in 3.5.0
+
+- **Finished scans always build their dossier**, even if the app misses the completion signal. Saved results can be rebuilt without scanning again.
+- **Smarter auto-pivot:** searching your first+last username with your name also checks the initial+last form (jordanmercer also checks jmercer), with fewer junk and wrong-person leads.
+- **New dossier tools:** exclude and restore findings, snapshot evidence with SHA-256 hashes, compare two scans, and retry sources that failed.
+- **More public sources**, better photo and phone evidence, fewer false identity matches, and interface and accessibility fixes.
+
+Android: installs as an update over earlier releases. Photo and phone extraction from some web pages is not available on Android yet.
+
 Check what is publicly findable about yourself, see how sure the app is about each result, and ask sites to take your information down. Runs on Windows and Android.
 
 **[Download the latest release](https://github.com/PeterPotter1980/FindMe/releases)**
