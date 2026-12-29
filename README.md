@@ -2,7 +2,11 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.0
+## What's new in 3.9.1
+
+- **A cleaner report screen:** the scan output is folded behind a **Scan details** link, which shows how many sources failed.
+
+## Earlier: 3.9.0
 
 - **Your photos:** At a Glance now links to free photo searches, so you can look for copies of your profile pictures, such as on a fake account.
 
