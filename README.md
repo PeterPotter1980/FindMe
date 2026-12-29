@@ -2,7 +2,11 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.7.1
+## What's new in 3.7.2
+
+- **Fewer results from the wrong place:** when you type a location, finds that point to another state or country are listed as Unverified leads, and the weekly check no longer adds far-off listings on its own. It reads places from page text, so it can miss some or hold back a real one.
+
+## Earlier: 3.7.1
 
 - **Cleaner auto-pivot:** it no longer chases mail-report addresses, pieces of web addresses or a lone first or last name. Re-run earlier scans, especially of Yahoo addresses.
 
