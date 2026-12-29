@@ -2,7 +2,11 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.8.0
+## What's new in 3.9.0
+
+- **Your photos:** At a Glance now links to free photo searches, so you can look for copies of your profile pictures, such as on a fake account.
+
+## Earlier: 3.8.0
 
 - **At a Glance:** every report opens on a plain-language summary of what needs attention and what to do, with an urgent warning if password-stealing malware is on record. It says "Not checked" rather than "Nothing found" when a source did not answer.
 
@@ -44,7 +48,7 @@ Check what is publicly findable about yourself, see how sure the app is about ea
 
 **[Read this guide as a PDF](docs/FindMe-User-Guide.pdf)** (this page plus the in-app Guide, terms and legal notice, for offline reading)
 
-![Report overview](docs/img/dossier-overview.png)
+![At a Glance: the plain-language summary](docs/img/at-a-glance.png)
 
 *Every screenshot on this page comes from an invented person, "Jordan Mercer" for demonstration purposes.*
 
@@ -101,7 +105,7 @@ All of these services have a free tier, and none of them require a payment metho
 | Coverage | 15 scan modules, about 500 to 4,200 username sites, 28 passive email account checks, about 160 people-search sites checked and 1,300+ brokers in the removal list |
 | Auto-pivot | Searches what it finds, round after round, and shows the chain |
 | Evidence | Every finding graded Confirmed, Corroborated or Unverified |
-| Report | Profile, exposure risk, timeline, connection graph, photos, exports |
+| Report | Plain-language summary, profile, exposure risk, timeline, connection graph, photos, exports |
 | Removals | Letters for data brokers, sent from inside the app, with a tracker |
 | Cost | No account or subscription needed. [Free API keys](#api-keys) are optional but strongly recommended. AI is optional |
 
@@ -141,7 +145,7 @@ The bar at the top switches between **Scan, Dossier, Photos, Removals, Pivots, C
 
 ## Workstation UI and Color Themes
 
-Version 3.4.0 has been modified to have an **Analyst Workstation** interface: grid workspace with with borders, tabular mcounters, and a less cluttered navigation across desktop and Android.
+Version 3.4.0 has been modified to have an **Analyst Workstation** interface: grid workspace with borders, tabular counters, and a less cluttered navigation across desktop and Android.
 
 - **Desktop command bar and mobile bottom bar:** Switches between **Scan, Dossier, Photos, Removals, Pivots, Cases** and **Guide**, with **Live Telemetry**, active module count, **Sessions**, the **Theme** selector, **Updates**, **?** (keyboard shortcuts) and **AI Engine**.
 - **Persistent theme selection:** Your theme is saved in browser `localStorage` (`osint_theme`) and updates UI surfaces, status-bar metadata (`#meta-theme-color` on Android), charts, and the Entity Graph automatically.
@@ -245,7 +249,20 @@ When everything is finished a **Scan complete** window gives the totals.
 
 ## Dossier
 
-The report is called the dossier. Its tabs are **Overview & Risk, Accounts, Phone & Telecom, Breaches, Public & Web, Timeline, Entity Graph, Media & EXIF, Unverified, Photos, Removals** and **Pivots**. The pivot chain at the top shows every round that was followed.
+The report is called the dossier. Its tabs are **At a Glance, Overview & Risk, Accounts, Phone & Telecom, Breaches, Public & Web, Timeline, Entity Graph, Media & EXIF, Unverified, Photos, Removals** and **Pivots**. The pivot chain at the top shows every round that was followed.
+
+### At a Glance
+
+The report opens here. Each card covers one thing to worry about: password-stealing malware, leaked passwords, data breaches, sites selling your details, home address, phone number, birth date, relatives, ID and bank details, and your photos. Each says what was found and what to do about it.
+
+| Card label | Meaning |
+| :-- | :-- |
+| Act now | Malware on record copied saved passwords tied to your email. |
+| Needs attention | Something of yours was found. |
+| Check this | A clue that may or may not be you. |
+| Not checked | A source did not run or did not answer, so the app cannot say. |
+| Check yourself | Something the app cannot search for you, such as copies of your photo. |
+| Nothing found | The sources checked answered and had nothing. It is not proof that nothing exists. |
 
 ### Accuracy and Confidence
 
@@ -314,7 +331,7 @@ Links accounts, emails, places and names. Zoom with **+**, **-** and **Fit**, dr
 
 ## Photos
 
-Pictures found on matching profiles, strongest first. Each has links to reverse-image search it on **Google Lens, Yandex, TinEye** and **Bing**. The app also compares picture fingerprints, which links accounts that reuse a photo. Tick some and press **Pivot on selected photos** to scan the pictures themselves and merge what they reveal into the case.
+Pictures found on matching profiles, strongest first. Each has links to reverse-image search it on **Google Lens, Yandex, TinEye** and **Bing**. The **Your photos** card on At a Glance links to TinEye, Google Lens and Yandex, where you can drop in a picture from your own device. The search site receives a copy of it. If you have a paid TinEye API key, a scan with an uploaded photo searches TinEye for you. The app also compares picture fingerprints, which links accounts that reuse a photo. Tick some and press **Pivot on selected photos** to scan the pictures themselves and merge what they reveal into the case.
 
 ![Photos](docs/img/photos.png)
 
@@ -339,7 +356,11 @@ Open **Replies and follow-ups** at the top of the Removal Center and press **Che
 - **Held for review.** A reply says your data was removed, but the sender could not be verified (no matching mail-server check and no reference to your letter). Nothing changes until you read it yourself.
 - **Confirmed by broker** means a verified reply said so. **Not in latest search** means a later search of that site did not turn up the listing; it is not proof of removal, so open the old link to check.
 - **Bounced.** If an address bounces, that company moves to its web form for you, and only you.
-- **Due follow-ups.** A request is due 25 days after it was sent (45 days once a verified reply acknowledges it). A banner counts them and **Draft the follow-ups** prepares letters for you to review and confirm. Nothing is sent by itself, and there is no background service. **Add reminder to my calendar** downloads a one-day event that works even when FindMe is closed.
+- **Due follow-ups.** A request is due 25 days after it was sent (45 days once a verified reply acknowledges it). A banner counts them and **Draft the follow-ups** prepares letters for you to review and confirm. Nothing is sent by itself. **Add reminder to my calendar** downloads a one-day event that works even when FindMe is closed.
+
+### Weekly check (Windows)
+
+Off by default. Tick **Check this case every week** in the Removal Center and, once a week, even when FindMe is closed, it searches the people-search sites again, checks your mail for broker replies and tells you what is due. It never sends anything.
 
 ### Sending from inside the app
 
@@ -424,7 +445,9 @@ Better web results also improve the rest of the report. A newly found profile or
 | Brave | Independent web index | $5 of credit a month (about 1,000 searches) | [Brave Search API](https://api-dashboard.search.brave.com/register) |
 | CourtListener | Court records, which need a token | Free account | [courtlistener.com](https://www.courtlistener.com/register/) |
 
-None of these needed a payment method to sign up as of December 2026. Prices, allowances and signup rules change, so check the provider's own page. A deep scan with auto-pivot can use well over a hundred searches across your engines.
+TinEye also has a paid API for automatic reverse-image search. It is optional and not needed for the free photo links.
+
+None of the services in the table needed a payment method to sign up as of December 2026. Prices, allowances and signup rules change, so check the provider's own page. A deep scan with auto-pivot can use well over a hundred searches across your engines.
 
 Remembered keys are stored **unencrypted** on your device. **Forget saved keys** removes them, including saved email sign-in details.
 
@@ -454,6 +477,7 @@ The Android app has the same engine and screens as the Windows one, with these d
 - The AI subscription helper is not available.
 - Exports use the Android share sheet.
 - **Update now** downloads and installs a newer APK after you confirm it in the system installer.
+- The weekly check is not available, and photos and phone numbers are not read from some web pages.
 
 <img src="docs/img/android-dossier.png" alt="Exposure risk score on Android" width="260" /> <img src="docs/img/android-accounts.png" alt="Found accounts on Android" width="260" /> <img src="docs/img/android-removals.png" alt="Removal Center on Android" width="260" />
 
