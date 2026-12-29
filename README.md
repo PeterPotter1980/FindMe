@@ -61,6 +61,7 @@ Check what is publicly findable about yourself, see how sure the app is about ea
 ## Contents
 
 - [Why and What This Is](#why-and-what-this-is)
+- [Why the source is not public](#why-the-source-is-not-public)
 - [Get the FREE API Search Keys](#get-the-free-api-search-keys)
 - [Features](#features)
 - [Install](#install)
@@ -91,6 +92,14 @@ Lots of people-search services show you a teaser, then want money or an account.
 It shows what can be found about you, says how sure it is, tells you what to do in plain English, and writes the removal requests for you to send. It runs on your own device. It uses its own code, and owes a lot to the open-source tools listed in [Credits](#credits).
 
 The app still asks outside websites and public databases for information, and can use outside search services and an AI provider if you choose them.
+
+## Why the source is not public
+
+FindMe is free, and I am not trying to make money from it. I keep the code private so that everyone gets every feature, without handing a ready-made starting point to a stalker or anyone else who wants to change it into something worse.
+
+It is not a perfect lock, and no tool can check why someone is searching. It is one step that makes misuse harder, and I will not apologize for taking it.
+
+If that bothers you, you are free to pay a subscription service instead. They will not give you their code either.
 
 ## Get the FREE API Search Keys
 
