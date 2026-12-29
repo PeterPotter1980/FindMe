@@ -82,10 +82,11 @@ Check what is publicly findable about yourself, see how sure the app is about ea
 
 ## Why and What This Is
 
-Many of the "people search" tools eventually lock some of the information behind a paywall, require an account, or force some type of paid upgrade to view a lot of information you can already find yourself at no cost.
-FindMe started as a personal project to combine free, publicly accessible sources into one place with one easy search.
+Lots of people-search services show you a teaser, then want money or an account. FindMe started as a personal project to put free public sources into one easy search.
 
-**It does not run anyone else's OSINT scanning tools.** Earlier releases wrapped programs such as Maigret, Sherlock and Holehe. Today every scan is the app's own code and there is nothing else to install. An effort was made to improve the results from previous OSINT tools, but this app still recognizes that without them it would not exist.  The app still asks outside websites and public databases for information, and can use outside search services and an AI provider if you choose them.
+It shows what can be found about you, says how sure it is, tells you what to do in plain English, and writes the removal requests for you to send. It runs on your own device. It uses its own code, and owes a lot to the open-source tools listed in [Credits](#credits).
+
+The app still asks outside websites and public databases for information, and can use outside search services and an AI provider if you choose them.
 
 ## Get the FREE API Search Keys
 
