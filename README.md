@@ -2,7 +2,11 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.7.0
+## What's new in 3.7.1
+
+- **Cleaner auto-pivot:** it no longer chases mail-report addresses, pieces of web addresses or a lone first or last name. Re-run earlier scans, especially of Yahoo addresses.
+
+## Earlier: 3.7.0
 
 - **Weekly check** (Windows, off by default): searches people-search sites again, checks for broker replies and tells you what is due, even when FindMe is closed. It never sends anything.
 
