@@ -46,6 +46,8 @@ Check what is publicly findable about yourself, see how sure the app is about ea
 
 **[Download the latest release](https://github.com/PeterPotter1980/FindMe/releases)**
 
+**[See it in pictures](docs/TOUR.md)** ([PDF](docs/FindMe-Tour.pdf))
+
 **[Read this guide as a PDF](docs/FindMe-User-Guide.pdf)** (this page plus the in-app Guide, terms and legal notice, for offline reading)
 
 ![At a Glance: the plain-language summary](docs/img/at-a-glance.png)
@@ -296,8 +298,6 @@ Accounts found for the person, grouped by type, each with its grade and how it w
 ### Phone and telecom
 
 Numbers linked to the person, with region, carrier and where each one came from. A number seen only in a directory snippet is not treated as verified.
-
-![Phone and telecom](docs/img/dossier-phone.png)
 
 ### Breaches
 
