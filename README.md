@@ -2,7 +2,11 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.7.3
+## What's new in 3.8.0
+
+- **At a Glance:** every report opens on a plain-language summary of what needs attention and what to do, with an urgent warning if password-stealing malware is on record. It says "Not checked" rather than "Nothing found" when a source did not answer.
+
+## Earlier: 3.7.3
 
 - **Fewer strangers who share your name:** pages on other countries' domains and profiles that only match your name are now listed as Unverified. A shared name in your own country can still get through, so check each result.
 
