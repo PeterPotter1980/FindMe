@@ -2,7 +2,12 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.2
+## What's new in 3.9.3
+
+- **Approve all your removal letters in one tap**, then go straight to Send. No more pressing Looks good 100 times.
+- **Send can no longer get stuck out of reach on a phone**, and you can switch apps while a big batch goes out.
+
+## Earlier: 3.9.2
 
 - **Update now works on Android:** you can leave the app while it downloads, it shows progress, and it says what went wrong if it fails. On 3.9.1 or older, download the new APK from the Releases page this once.
 
@@ -361,7 +366,7 @@ The Removal Center walks you through four steps:
 
 1. **Pick.** Sites and accounts where this person turned up, with several listings from one site shown as one row. Each says plainly whether it is an email request or something you do yourself on a web form.
 2. **About you.** Your name, the email you want replies at, and where you live. Letters name a privacy law only if one covers you. A state with no general consumer privacy law, such as Ohio, gets a plain request under each company's own opt-out policy. Canada, the EU and the UK are listed too. Tick the box saying you are this person or their authorised agent; no letter is written until you do. Set up sending from the app here, once.
-3. **Review.** Each email appears the way it will arrive, one at a time, with your details highlighted. Press **Looks good** on each one. You can **edit** a letter, and **Reset to original** brings the first version back. A line tells you why a law is cited, and a letter that names a law which does not cover you cannot be sent.
+3. **Review.** Each email appears the way it will arrive, one at a time, with your details highlighted. Press **Looks good** on each one, or **Approve all** to do the whole batch in one tap. You can **edit** a letter, and **Reset to original** brings the first version back. A line tells you why a law is cited, and a letter that names a law which does not cover you cannot be sent.
 4. **Send.** One summary ("6 emails will go out, 2 need you to use a web form") and one Send button. Sites that share one mailbox get a single email. Web-form and account items get a card with **Open link**, **Copy my details** and **Mark done**.
 
 ![Letter preview](docs/img/removal-preview.png)
