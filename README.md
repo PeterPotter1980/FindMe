@@ -2,7 +2,11 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.1
+## What's new in 3.9.2
+
+- **Update now works on Android:** you can leave the app while it downloads, it shows progress, and it says what went wrong if it fails. On 3.9.1 or older, download the new APK from the Releases page this once.
+
+## Earlier: 3.9.1
 
 - **A cleaner report screen:** the scan output is folded behind a **Scan details** link, which shows how many sources failed.
 
