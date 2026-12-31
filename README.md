@@ -2,7 +2,13 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.3
+## What's new in 3.9.4
+
+- **Faster, cleaner username scans:** 79 site checks that only ever blocked or failed in our tests are gone, and so is one that reported an account for any name.
+- **One new site:** Instructure Community.
+- **Retrying failed sites** on an older saved scan picks the right ones after this change.
+
+## Earlier: 3.9.3
 
 - **Approve all your removal letters in one tap**, then go straight to Send. No more pressing Looks good 100 times.
 - **Send can no longer get stuck out of reach on a phone**, and you can switch apps while a big batch goes out.
@@ -127,7 +133,7 @@ All of these services have a free tier, and none of them require a payment metho
 | Area | Definition |
 | :-- | :-- |
 | Search | Email, username, name, location, phone, link, photo or document, alone or together |
-| Coverage | 15 scan modules, about 500 to 4,200 username sites, 28 passive email account checks, about 160 people-search sites checked and 1,300+ brokers in the removal list |
+| Coverage | 15 scan modules, about 470 to 4,200 username sites, 28 passive email account checks, about 160 people-search sites checked and 1,300+ brokers in the removal list |
 | Auto-pivot | Searches what it finds, round after round, and shows the chain |
 | Evidence | Every finding graded Confirmed, Corroborated or Unverified |
 | Report | Plain-language summary, profile, exposure risk, timeline, connection graph, photos, exports |
@@ -205,7 +211,7 @@ Each category is called a seed. Use one or more. Each seed switches on the modul
 
 | Depth | Username sites checked | Use it when |
 | :-- | --: | :-- |
-| Quick | about 500 | You want a first look. |
+| Quick | about 470 | You want a first look. |
 | Standard | about 1,500 | Everyday use. |
 | Deep | about 4,200 | You want the widest sweep and can wait. |
 
@@ -373,7 +379,7 @@ The Removal Center walks you through four steps:
 
 ### After you send
 
-Open **Replies and follow-ups** at the top of the Removal Center and press **Check my mail**. FindMe reads your inbox with the same app password you used to send, only while the app is open, and only for replies to its own letters. The screen says "Mail checked as of ..." so you know how fresh it is. It cannot watch your mail while it is closed.
+Open **Replies and follow-ups** at the top of the Removal Center and press **Check my mail**. FindMe reads your inbox with the same app password you used to send, only while the app is open (or during the weekly check, if you turn that on), and only for replies to its own letters. The screen says "Mail checked as of ..." so you know how fresh it is. It does not watch your mail while it is closed unless you turn on the weekly check.
 
 - **Needs you.** A company asked you to confirm the request or use its form. The button opens the link only if it is a secure link on the company's own site.
 - **Held for review.** A reply says your data was removed, but the sender could not be verified (no matching mail-server check and no reference to your letter). Nothing changes until you read it yourself.
