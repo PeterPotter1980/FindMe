@@ -133,7 +133,7 @@ All of these services have a free tier, and none of them require a payment metho
 | Area | Definition |
 | :-- | :-- |
 | Search | Email, username, name, location, phone, link, photo or document, alone or together |
-| Coverage | 15 scan modules, about 470 to 4,200 username sites, 28 passive email account checks, about 160 people-search sites checked and 1,300+ brokers in the removal list |
+| Coverage | 15 scan modules, about 460 to 4,200 username sites, 28 passive email account checks, about 160 people-search sites checked and 1,300+ brokers in the removal list |
 | Auto-pivot | Searches what it finds, round after round, and shows the chain |
 | Evidence | Every finding graded Confirmed, Corroborated or Unverified |
 | Report | Plain-language summary, profile, exposure risk, timeline, connection graph, photos, exports |
@@ -211,7 +211,7 @@ Each category is called a seed. Use one or more. Each seed switches on the modul
 
 | Depth | Username sites checked | Use it when |
 | :-- | --: | :-- |
-| Quick | about 470 | You want a first look. |
+| Quick | about 460 | You want a first look. |
 | Standard | about 1,500 | Everyday use. |
 | Deep | about 4,200 | You want the widest sweep and can wait. |
 
