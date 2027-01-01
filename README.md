@@ -2,7 +2,14 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.6
+## What's new in 3.9.8
+
+- People-search pages that may belong to someone with the same name are still listed, but no longer count toward the graph, timeline, scores, summary, photos or phone numbers.
+- A paid search service that is out of credit is no longer called again during the scan, and the scan says so.
+- Links you add by hand now appear in the removal tracker.
+- Location matching: Kansas City, Missouri no longer counts as Kansas.
+
+## Earlier: 3.9.6
 
 - **Other people's pages stay out of your report:** a people-search page that lists everyone with your name, or one about someone with your name in another place, no longer adds relatives, addresses, ages or suggested searches to yours. It still shows in Removals so you can check it.
 - **Removals tells you when a link is a search page:** open it and copy your own entry's link, because opt-out forms refuse the search page itself.
