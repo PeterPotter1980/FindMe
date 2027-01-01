@@ -2,7 +2,14 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.8
+## What's new in 3.9.9
+
+- Optional proxy for scans (AI Engine > Proxy for scans). While it is on, nothing connects around it. Use socks5h:// for the full scan; with http://, pages found during a scan are not read. Mail and the AI sign-in helper are off while it is on.
+- Username site filter: pick which categories and countries to check. A filtered scan says how many sites it skipped.
+- A "This is mine" button for email addresses the scan found.
+- Android: releases are now signed with the FindMe release key. Your installed copy updates normally, with no reinstall.
+
+## Earlier: 3.9.8
 
 - People-search pages that may belong to someone with the same name are still listed, but no longer count toward the graph, timeline, scores, summary, photos or phone numbers.
 - A paid search service that is out of credit is no longer called again during the scan, and the scan says so.
