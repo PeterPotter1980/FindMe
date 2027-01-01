@@ -2,7 +2,13 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.9
+## What's new in 3.9.10
+
+- Windows "Update now" now replaces a connection that stalls or drops and carries on where it stopped, and shows how far the download is.
+- A name is no longer taken from a machine-translated Reddit page ("Travis dating" reads as "Travis dater" in Norwegian).
+- If "Update now" stalls on your current version, download FindMe.exe from this page, close FindMe, and replace the file.
+
+## Earlier: 3.9.9
 
 - Optional proxy for scans (AI Engine > Proxy for scans). While it is on, nothing connects around it. Use socks5h:// for the full scan; with http://, pages found during a scan are not read. Mail and the AI sign-in helper are off while it is on.
 - Username site filter: pick which categories and countries to check. A filtered scan says how many sites it skipped.
