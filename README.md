@@ -2,7 +2,13 @@
 
 > **Provided as is, with no support.**
 
-## What's new in 3.9.4
+## What's new in 3.9.6
+
+- **Other people's pages stay out of your report:** a people-search page that lists everyone with your name, or one about someone with your name in another place, no longer adds relatives, addresses, ages or suggested searches to yours. It still shows in Removals so you can check it.
+- **Removals tells you when a link is a search page:** open it and copy your own entry's link, because opt-out forms refuse the search page itself.
+- **Clearer cards when you scan without an email:** they say no email was typed and name the addresses the scan checked by itself.
+
+## Earlier: 3.9.4
 
 - **Faster, cleaner username scans:** 79 site checks that only ever blocked or failed in our tests are gone, and so is one that reported an account for any name.
 - **One new site:** Instructure Community.
